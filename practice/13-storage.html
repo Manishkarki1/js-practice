@@ -1,0 +1,27 @@
+<!doctype html>
+<!-- PRACTICE — open with Live Server. Write your code in 13-storage.js -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Storage practice</title>
+  <link rel="stylesheet" href="../assets/lesson.css">
+  <script src="13-storage.js" defer></script>
+</head>
+<body>
+<main>
+  <h1>Storage practice</h1>
+  <p><label for="username">Your name</label> <input id="username" type="text"> <button id="save-name" type="button">Save</button></p>
+  <p id="greeting"></p>
+  <h2>Favourite dishes</h2>
+  <p><label for="fav">Add a favourite</label> <input id="fav" type="text"> <button id="add-fav" type="button">Add</button></p>
+  <ul id="favs"></ul>
+  <h2>Feedback (auto-saved draft)</h2>
+  <form id="feedback">
+    <p><label for="message">Message</label><br><textarea id="message" name="message" rows="4" cols="40"></textarea></p>
+    <button type="submit">Send feedback</button>
+  </form>
+  <p id="sent" role="status"></p>
+</main>
+</body>
+</html>

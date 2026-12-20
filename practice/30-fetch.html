@@ -1,0 +1,36 @@
+<!doctype html>
+<!-- PRACTICE — write your code in 30-fetch.js -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fetch practice</title>
+  <link rel="stylesheet" href="../assets/lesson.css">
+  <script src="30-fetch.js" defer></script>
+</head>
+<body>
+<main>
+  <h1>Fetch practice</h1>
+  <h2>★ Veg dishes</h2>
+  <button id="load-veg" type="button">Load veg dishes</button>
+  <p id="veg-status" role="status"></p>
+  <ul id="veg-list"></ul>
+
+  <h2>★★ One dish by id</h2>
+  <form id="dish-form">
+    <label for="dish-id">Dish id</label> <input id="dish-id" name="id" type="number" min="1" required>
+    <button type="submit">Find</button>
+  </form>
+  <p id="dish-result" role="status"></p>
+
+  <h2>★★★ Order form with server validation</h2>
+  <form id="order-form" novalidate>
+    <p><label for="name">Name</label> <input id="name" name="name" type="text" aria-describedby="name-error"> <span id="name-error" class="error"></span></p>
+    <p><label for="phone">Phone</label> <input id="phone" name="phone" type="tel" aria-describedby="phone-error"> <span id="phone-error" class="error"></span></p>
+    <p><label for="dish">Dish id</label> <input id="dish" name="dish" type="number" value="1" aria-describedby="items-error"> <span id="items-error" class="error"></span></p>
+    <button type="submit">Order 1 plate</button>
+  </form>
+  <p id="order-result" role="status"></p>
+</main>
+</body>
+</html>

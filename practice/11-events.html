@@ -1,0 +1,30 @@
+<!doctype html>
+<!-- PRACTICE — open with Live Server. Write your code in 11-events.js -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Events practice</title>
+  <link rel="stylesheet" href="../assets/lesson.css">
+  <script src="11-events.js" defer></script>
+</head>
+<body>
+<main>
+  <h1>Events practice</h1>
+  <p><button id="like" type="button">👍 Like</button> <span id="like-count">0</span></p>
+  <p><button id="toggle-hours" type="button">Show opening hours</button></p>
+  <p id="hours" class="is-hidden">10 AM – 9 PM, every day</p>
+  <ul id="menu" class="menu-grid">
+    <li class="card" data-price="180"><h3>Chicken Momo</h3>
+      <button type="button" data-action="minus" data-dish="chicken">−</button>
+      <span data-qty="chicken">0</span>
+      <button type="button" data-action="plus" data-dish="chicken">+</button></li>
+    <li class="card" data-price="200"><h3>Buff Momo</h3>
+      <button type="button" data-action="minus" data-dish="buff">−</button>
+      <span data-qty="buff">0</span>
+      <button type="button" data-action="plus" data-dish="buff">+</button></li>
+  </ul>
+  <p>Total: Rs <span id="total">0</span></p>
+</main>
+</body>
+</html>

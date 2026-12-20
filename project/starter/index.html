@@ -1,0 +1,54 @@
+<!doctype html>
+<!-- Project 1 starter — Momo Express. Run with Live Server (modules need http://, not file://). -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Momo Express | Order momos online in Kathmandu</title>
+  <meta name="description" content="Browse the Momo Express menu, build your order and check out online.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <strong>Momo Express</strong>
+      <p>Cart: <span id="cart-count">0</span> items · Rs <span id="cart-total">0</span></p>
+    </div>
+  </header>
+
+  <main class="container layout">
+    <section aria-labelledby="menu-heading">
+      <h1 id="menu-heading">Menu</h1>
+
+      <form id="filters" class="filters">
+        <label for="q">Search</label>
+        <input id="q" name="q" type="search" autocomplete="off">
+        <!-- TODO (feature 3): a filter (e.g. veg / style) and a sort select -->
+        <button type="submit">Apply</button>
+      </form>
+
+      <p id="menu-status" role="status"></p>
+      <ul id="menu" class="menu-grid"></ul>
+
+      <nav class="pagination" aria-label="Menu pages">
+        <button id="prev" type="button">← Previous</button>
+        <span id="page-info"></span>
+        <button id="next" type="button">Next →</button>
+      </nav>
+    </section>
+
+    <aside aria-labelledby="cart-heading">
+      <h2 id="cart-heading">Your cart</h2>
+      <ul id="cart"></ul>
+
+      <h2>Checkout</h2>
+      <form id="checkout" novalidate>
+        <!-- TODO (feature 8): name, phone, delivery area — each with a label and an error span -->
+        <button type="submit">Place order</button>
+      </form>
+      <p id="checkout-status" role="status"></p>
+    </aside>
+  </main>
+</body>
+</html>

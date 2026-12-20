@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "name": "Chicken Steam Momo",
+    "price": 180,
+    "veg": false,
+    "style": "steam"
+  },
+  {
+    "id": 2,
+    "name": "Buff Steam Momo",
+    "price": 170,
+    "veg": false,
+    "style": "steam"
+  },
+  {
+    "id": 3,
+    "name": "Veg Steam Momo",
+    "price": 150,
+    "veg": true,
+    "style": "steam"
+  },
+  {
+    "id": 4,
+    "name": "Paneer Steam Momo",
+    "price": 200,
+    "veg": true,
+    "style": "steam"
+  },
+  {
+    "id": 5,
+    "name": "Chicken Jhol Momo",
+    "price": 210,
+    "veg": false,
+    "style": "jhol"
+  },
+  {
+    "id": 6,
+    "name": "Buff Jhol Momo",
+    "price": 200,
+    "veg": false,
+    "style": "jhol"
+  },
+  {
+    "id": 7,
+    "name": "Veg Jhol Momo",
+    "price": 180,
+    "veg": true,
+    "style": "jhol"
+  },
+  {
+    "id": 8,
+    "name": "Mushroom Jhol Momo",
+    "price": 190,
+    "veg": true,
+    "style": "jhol"
+  },
+  {
+    "id": 9,
+    "name": "Chicken Kothey Momo",
+    "price": 200,
+    "veg": false,
+    "style": "kothey"
+  },
+  {
+    "id": 10,
+    "name": "Buff Kothey Momo",
+    "price": 190,
+    "veg": false,
+    "style": "kothey"
+  },
+  {
+    "id": 11,
+    "name": "Veg Kothey Momo",
+    "price": 160,
+    "veg": true,
+    "style": "kothey"
+  },
+  {
+    "id": 12,
+    "name": "Cheese Kothey Momo",
+    "price": 230,
+    "veg": true,
+    "style": "kothey"
+  },
+  {
+    "id": 13,
+    "name": "Chicken C-Momo",
+    "price": 220,
+    "veg": false,
+    "style": "c-momo"
+  },
+  {
+    "id": 14,
+    "name": "Buff C-Momo",
+    "price": 210,
+    "veg": false,
+    "style": "c-momo"
+  },
+  {
+    "id": 15,
+    "name": "Paneer C-Momo",
+    "price": 220,
+    "veg": true,
+    "style": "c-momo"
+  },
+  {
+    "id": 16,
+    "name": "Veg C-Momo",
+    "price": 190,
+    "veg": true,
+    "style": "c-momo"
+  },
+  {
+    "id": 17,
+    "name": "Chicken Fried Momo",
+    "price": 200,
+    "veg": false,
+    "style": "fried"
+  },
+  {
+    "id": 18,
+    "name": "Buff Fried Momo",
+    "price": 190,
+    "veg": false,
+    "style": "fried"
+  },
+  {
+    "id": 19,
+    "name": "Veg Fried Momo",
+    "price": 170,
+    "veg": true,
+    "style": "fried"
+  },
+  {
+    "id": 20,
+    "name": "Sausage Fried Momo",
+    "price": 180,
+    "veg": false,
+    "style": "fried"
+  },
+  {
+    "id": 21,
+    "name": "Chicken Sadeko Momo",
+    "price": 230,
+    "veg": false,
+    "style": "sadeko"
+  },
+  {
+    "id": 22,
+    "name": "Buff Sadeko Momo",
+    "price": 220,
+    "veg": false,
+    "style": "sadeko"
+  },
+  {
+    "id": 23,
+    "name": "Veg Sadeko Momo",
+    "price": 200,
+    "veg": true,
+    "style": "sadeko"
+  },
+  {
+    "id": 24,
+    "name": "Chocolate Momo",
+    "price": 250,
+    "veg": true,
+    "style": "dessert"
+  }
+]

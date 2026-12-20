@@ -1,0 +1,80 @@
+/* Shared, minimal styles for Phase 2 browser lessons (CSS was Phase 1 — this just keeps demos readable). */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 1rem 2rem;
+  line-height: 1.5;
+  color: #222;
+}
+
+:focus-visible {
+  outline: 3px solid #2b7bd9;
+  outline-offset: 2px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.card h3 {
+  margin: 0 0 0.25rem;
+}
+
+.is-open {
+  color: #2e7d32;
+  font-weight: 700;
+}
+
+.is-closed {
+  color: #b3261e;
+  font-weight: 700;
+}
+
+.is-hidden {
+  display: none;
+}
+
+.error {
+  color: #b3261e;
+}
+
+.badge {
+  display: inline-block;
+  background: #d9442b;
+  color: white;
+  border-radius: 999px;
+  padding: 0 0.5rem;
+  font-size: 0.85rem;
+}
+
+button {
+  font: inherit;
+  padding: 0.4rem 0.9rem;
+  border-radius: 6px;
+  border: 1px solid #999;
+  background: #fff;
+  cursor: pointer;
+}
+
+input,
+select,
+textarea {
+  font: inherit;
+  padding: 0.4rem;
+}

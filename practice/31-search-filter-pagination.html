@@ -1,0 +1,32 @@
+<!doctype html>
+<!-- PRACTICE — write your code in 31-search-filter-pagination.js -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search &amp; pagination practice</title>
+  <link rel="stylesheet" href="../assets/lesson.css">
+  <script src="31-search-filter-pagination.js" defer></script>
+</head>
+<body>
+<main>
+  <h1>Students</h1>
+  <h2>★ Client-side search</h2>
+  <form id="student-search">
+    <label for="student-q">Name</label> <input id="student-q" name="q" type="search">
+    <button type="submit">Search</button>
+  </form>
+  <ul id="student-list"></ul>
+
+  <h2>★★ / ★★★ Menu with page numbers and page size</h2>
+  <label for="limit">Results per page</label>
+  <select id="limit">
+    <option value="6">6</option>
+    <option value="12">12</option>
+    <option value="24">24</option>
+  </select>
+  <ul id="menu" class="menu-grid"></ul>
+  <nav id="pages" aria-label="Pages"></nav>
+</main>
+</body>
+</html>
